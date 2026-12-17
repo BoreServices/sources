@@ -1,0 +1,9 @@
+[project]
+name = "bore-shoal"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "psutil>=7.2.2",
+    "python-dotenv>=1.2.4",
+    "shoal>=1.0.1",
+]

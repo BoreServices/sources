@@ -1,0 +1,9 @@
+ping messages are randomly picked from a list
+
+base: it took `0ms` to ping {ping_message} (edit: 0ms)
+
+pings:
+bore
+shoal
+discord gateway
+more..
