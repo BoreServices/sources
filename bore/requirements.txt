@@ -1,0 +1,15 @@
+discord.py==2.7.1
+aiohttp
+asyncpg
+colorthief
+english_words
+humanfriendly
+humanize
+jishaku
+loguru
+psutil
+Pillow
+xxhash
+flask
+flask-socketio
+lava-lyra[discord.py]

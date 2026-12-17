@@ -1,0 +1,1 @@
+"""Pinterest integration command service."""
